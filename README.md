@@ -66,5 +66,5 @@ npm run check
 
 **Mohamed Aziz Tabakh**
 - GitHub: [@MrTBK](https://github.com/MrTBK)
-- LinkedIn: [Mohamed Aziz Tabakh](https://www.linkedin.com/in/mohamed-aziz-tabakh)
+- LinkedIn: [Mohamed Aziz Tabakh](https://www.linkedin.com/in/aziz-tabakh)
 - Portfolio: [mohamedaziztabakh.com](https://mohamedaziztabakh.com)

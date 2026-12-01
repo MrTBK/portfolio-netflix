@@ -48,7 +48,7 @@ const RECOMMENDATIONS: Recommendation[] = [
       "Data Quality & Hygiene",
       "Python ETL",
     ],
-    linkedinUrl: "https://www.linkedin.com/in/mohamed-aziz-tabakh-7b4674234",
+    linkedinUrl: "https://www.linkedin.com/in/aziz-tabakh",
   },
   {
     id: "esen",
@@ -72,7 +72,7 @@ const RECOMMENDATIONS: Recommendation[] = [
       "Advanced SQL",
       "Statistical Analysis",
     ],
-    linkedinUrl: "https://www.linkedin.com/in/mohamed-aziz-tabakh-7b4674234",
+    linkedinUrl: "https://www.linkedin.com/in/aziz-tabakh",
   },
   {
     id: "hive",
@@ -96,7 +96,7 @@ const RECOMMENDATIONS: Recommendation[] = [
       "Competitive Programming",
       "Team Leadership",
     ],
-    linkedinUrl: "https://www.linkedin.com/in/mohamed-aziz-tabakh-7b4674234",
+    linkedinUrl: "https://www.linkedin.com/in/aziz-tabakh",
   },
 ];
 
