@@ -222,6 +222,26 @@
       }
     },
     {
+      "title": "TunisPack Industries — Industrial BI",
+      "description": "Industrial BI audit and analytics pipeline for TunisPack Industries (ESEN Manouba). Covers UTF-8 CSV extraction, Power Query M data cleaning (4,167 valid rows, 28 quarantined errors), a 6-fact-table star schema with 12 DAX measures, and a 5-page dashboard tracking 27.7M produced units and 95.98% plan realization.",
+      "techUsed": "Power Query M, DAX, Star Schema, Power BI, LaTeX",
+      "category": "BI & Data Engineering",
+      "githubUrl": "https://github.com/MrTBK/tunisPack",
+      "image": {
+        "url": "/sites/mrtbk/tunispack.png"
+      }
+    },
+    {
+      "title": "P21 VAmPI API Security Audit",
+      "description": "Application security audit of the deliberately vulnerable VAmPI REST API in local Docker against OWASP API Security Top 10 (2023). Confirmed 8 vulnerabilities (hardcoded JWT secret, BOLA, BOPLA mass assignment, debug endpoint, SQL injection, Werkzeug debugger) across 44 Postman/Newman assertions and OWASP ZAP scans.",
+      "techUsed": "OWASP ZAP, Postman, Newman, Docker, OpenAPI, Python",
+      "category": "Systems & Infrastructure",
+      "githubUrl": "https://github.com/MrTBK/p21-vampi-api-security",
+      "image": {
+        "url": "/sites/mrtbk/vampi_security.png"
+      }
+    },
+    {
       "title": "MaintIQ — Industrial Predictive Maintenance",
       "description": "Condition monitoring and predictive maintenance analytics platform for industrial machinery: machine failure forecasting, risk score analysis, MTBF/MTTR metrics, and maintenance scheduling insights.",
       "techUsed": "TypeScript, Python, Machine Learning, IoT Analytics, Predictive Modeling",
@@ -239,6 +259,26 @@
       "githubUrl": "https://github.com/MrTBK/Shadow-Code",
       "image": {
         "url": "/sites/mrtbk/shadow_code.png"
+      }
+    },
+    {
+      "title": "ChurnLab — Customer Churn MLOps",
+      "description": "End-to-end customer churn prediction and MLOps platform built with Angular 22, FastAPI, PostgreSQL 16, and MLflow. Features a 10-point data quality audit engine, multi-algorithm training, what-if scenario simulation, 6-stage DAG pipeline tracking, and KS/PSI drift monitoring.",
+      "techUsed": "Angular, FastAPI, MLflow, PostgreSQL, scikit-learn, Docker",
+      "category": "AI & Machine Learning",
+      "repoLabel": "Local MLOps Project",
+      "image": {
+        "url": "/sites/mrtbk/churnlab.png"
+      }
+    },
+    {
+      "title": "Smart Restaurant Digital Twin",
+      "description": "Real-time 3D computer vision and IoT digital twin for restaurant operations using Three.js and WebGL. Includes synthetic YOLOv8 pose skeleton overlays, spatial footfall density heatmaps, an autonomous AGV delivery rover state machine, 4-split CCTV camera views, and wait-time analytics.",
+      "techUsed": "Three.js, WebGL, YOLOv8, JavaScript, Tailwind CSS, Robotics",
+      "category": "AI & Machine Learning",
+      "githubUrl": "https://github.com/MrTBK/smart-restaurant-digital-twin",
+      "image": {
+        "url": "/sites/mrtbk/smart_restaurant.png"
       }
     },
     {
@@ -272,13 +312,53 @@
       }
     },
     {
-      "title": "Arduino Autonomous & Bluetooth Robotics",
-      "description": "Embedded robotics suite: 1) Bluetooth smartphone-controlled vehicle, 2) Autonomous obstacle avoidance vehicle with dual ultrasonic sensors, and 3) Omnidirectional Mecanum-wheel robot.",
-      "techUsed": "Arduino, C++, Electronics, Sensors, Robotics, Hardware",
+      "title": "SalleFit — Gym Operations Platform",
+      "description": "Interactive gym member-service and staff operations prototype built with React, TypeScript, and Vite. Implements memberships and payment tracking, capacity-guarded group class reservations, manual staff occupancy updates, and role-based member/manager routes with 28 unit tests.",
+      "techUsed": "React, TypeScript, Vite, Tailwind CSS, UI/UX Design",
+      "category": "Mobile & Web",
+      "repoLabel": "Prototype · React & TS",
+      "image": {
+        "url": "/sites/mrtbk/sallefit.png"
+      }
+    },
+    {
+      "title": "Arduino Bluetooth Controlled Car",
+      "description": "Remote-controlled robotic vehicle powered by Arduino Uno, HC-05 Bluetooth UART module, L298N dual H-bridge driver, and 4 DC motors with PWM speed control and differential steering.",
+      "techUsed": "Arduino, C++, Bluetooth, H-Bridge, Robotics, Hardware",
       "category": "Robotics & Hardware",
       "githubUrl": "https://github.com/MrTBK/arduino-bluetooth-car",
       "image": {
         "url": "/sites/mrtbk/arduino_car.png"
+      }
+    },
+    {
+      "title": "Arduino Dual-Sensor Obstacle Car",
+      "description": "Autonomous obstacle-avoidance robot built on Arduino Uno using dual HC-SR04 ultrasonic sensors (left and right distance polling) and an L298N driver to steer around obstacles above a 20 cm threshold.",
+      "techUsed": "Arduino, C++, Ultrasonic, H-Bridge, Robotics, Hardware",
+      "category": "Robotics & Hardware",
+      "githubUrl": "https://github.com/MrTBK/Arduino-Obstacle-Detector-Car-with-Two-Sensors",
+      "image": {
+        "url": "/sites/mrtbk/arduino_two_sensors.png"
+      }
+    },
+    {
+      "title": "Arduino Mecanum-Wheel Bluetooth Robot",
+      "description": "Omnidirectional Mecanum-wheel robot controlled over Bluetooth serial commands with Arduino Uno, PWM-regulated motor channels, and directional kinematics (forward, reverse, left, right).",
+      "techUsed": "Arduino, C++, Mecanum, Bluetooth, Robotics, Hardware",
+      "category": "Robotics & Hardware",
+      "githubUrl": "https://github.com/MrTBK/Bluetooth-Mecanum-Wheel-Robot-Bluetooth",
+      "image": {
+        "url": "/sites/mrtbk/arduino_mecanum.png"
+      }
+    },
+    {
+      "title": "Arduino Single-Sensor Obstacle Car",
+      "description": "Autonomous obstacle-avoidance car powered by Arduino Uno, H-bridge motor driver, and a single HC-SR04 ultrasonic sensor with thresholded forward, reverse, stop, and escape-turn maneuvers.",
+      "techUsed": "Arduino, C++, Ultrasonic, H-Bridge, Robotics, Hardware",
+      "category": "Robotics & Hardware",
+      "githubUrl": "https://github.com/MrTBK/Obstacle-Detector-Car-with-One-Sensor",
+      "image": {
+        "url": "/sites/mrtbk/arduino_one_sensor.png"
       }
     }
   ],
