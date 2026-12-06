@@ -172,6 +172,16 @@
       }
     },
     {
+      "title": "Offline DOMjudge Contest Cluster & ICPC Resolver",
+      "description": "Built and ran an offline competitive programming judging cluster on Docker Compose for Bee Battle (ESEN Hive Club, University of Manouba), serving 47 university teams across 16 institutions over a multi-router LAN with no Internet access. Configured MariaDB 11.4, DOMjudge 9.0.1, up to 8 CPU-pinned judgehosts (custom chroot with PyPy 3.10, Rust, Go, Node.js 22, C#, Kotlin 2.1, C/C++, Java), mDNS routing (beebattle.local), multi-PC remote judging, and standby failover backed by 60-second MariaDB dumps over rsync/HTTP. Built a Python Polygon package converter (generators, validators, testlib checkers, merged PDFs), automated team provisioning with headless-Chrome A4 PDFs, customized DOMjudge Twig/CSS (16-problem scoreboard and paste/upload editor), and a read-only API exporter with an animated ICPC scoreboard resolver.",
+      "techUsed": "Docker Compose, DOMjudge, MariaDB, Python, Linux, mDNS, Twig & CSS, Headless Chrome",
+      "category": "Systems & Infrastructure",
+      "repoLabel": "ESEN Hive Club · Oct-Nov 2026",
+      "image": {
+        "url": "/sites/mrtbk/domjudge.png"
+      }
+    },
+    {
       "title": "COFICAB BI Integration & Enterprise AI",
       "description": "Enterprise decision-support system built for automotive manufacturer COFICAB. Includes automated Python/SSIS ETL pipelines extracting complex manufacturing Excel data into SQL Server, Star Schema Data Warehouse, Power BI KPI dashboards, and an enterprise AI assistant.",
       "techUsed": "Python, SSIS, SQL Server, Power BI, Flask, Angular, AI Chatbot",

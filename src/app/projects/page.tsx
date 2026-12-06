@@ -12,6 +12,7 @@ interface ProjectItem {
   techUsed: string;
   category?: string;
   githubUrl?: string;
+  repoLabel?: string;
   image?: {
     url?: string;
   };
@@ -58,11 +59,19 @@ const TECH_EMOJIS: Record<string, string> = {
   "Predictive Modeling": "🔮",
   TypeScript: "🔷",
   "Next.js": "▲",
+  "Docker Compose": "🐳",
+  DOMjudge: "⚖️",
+  MariaDB: "🗄️",
+  Linux: "🐧",
+  mDNS: "📡",
+  "Twig & CSS": "🎨",
+  "Headless Chrome": "🖨️",
 };
 
 const CATEGORIES = [
   "All",
   "BI & Data Engineering",
+  "Systems & Infrastructure",
   "AI & Machine Learning",
   "Mobile & Web",
   "Robotics & Hardware",
@@ -229,7 +238,9 @@ export default function ProjectsPage() {
                           <span>GitHub ↗</span>
                         </a>
                       ) : (
-                        <span className="text-xs text-gray-500">Enterprise</span>
+                        <span className="text-xs text-gray-500">
+                          {proj.repoLabel || "Enterprise"}
+                        </span>
                       )}
                     </div>
                   </div>
@@ -289,7 +300,7 @@ export default function ProjectsPage() {
                     PRODUCTION
                   </span>
                   <span className="px-1.5 py-0.5 rounded bg-zinc-800 text-zinc-300 text-[10px]">
-                    FULL-STACK / BI
+                    {selectedProject.category || "FULL-STACK / BI"}
                   </span>
                 </div>
 
@@ -341,7 +352,11 @@ export default function ProjectsPage() {
                         <span>↗</span>
                       </a>
                     ) : (
-                      <span className="text-xs text-gray-500 italic">Enterprise / Proprietary Repository</span>
+                      <span className="text-xs text-gray-500 italic">
+                        {selectedProject.repoLabel
+                          ? `${selectedProject.repoLabel} · Private Repository`
+                          : "Enterprise / Proprietary Repository"}
+                      </span>
                     )}
 
                     <a
