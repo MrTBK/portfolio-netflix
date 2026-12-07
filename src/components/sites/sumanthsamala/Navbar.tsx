@@ -14,7 +14,7 @@ export function Navbar({ profileImage = asset("/sites/sumanthsamala/blue.9b293a4
   const [scrolled, setScrolled] = useState(false);
   const [sidebarOpen, setSidebarOpen] = useState(false);
   const [activeAvatar, setActiveAvatar] = useState(profileImage);
-  const [homeLink, setHomeLink] = useState("/browse");
+  const [homeLink, setHomeLink] = useState("/profile/recruiter/");
   const pathname = usePathname();
 
   useEffect(() => {
@@ -29,7 +29,7 @@ export function Navbar({ profileImage = asset("/sites/sumanthsamala/blue.9b293a4
       setTimeout(() => setActiveAvatar(storedImage), 0);
     }
     if (storedProfile) {
-      setTimeout(() => setHomeLink(`/profile/${storedProfile}`), 0);
+      setTimeout(() => setHomeLink(`/profile/${storedProfile}/`), 0);
     }
 
     return () => window.removeEventListener("scroll", handleScroll);
@@ -52,14 +52,14 @@ export function Navbar({ profileImage = asset("/sites/sumanthsamala/blue.9b293a4
           </Link>
           <ul className="navbar-links">
             <li>
-              <Link href={homeLink} className={pathname.startsWith("/profile") || pathname === "/browse" ? "font-bold text-white text-[#E50914]" : ""}>
+              <Link href={homeLink} className={pathname.startsWith("/profile") || pathname.startsWith("/browse") ? "font-bold text-white text-[#E50914]" : ""}>
                 Home
               </Link>
             </li>
             <li>
               <Link
                 href="/education"
-                className={pathname === "/education" ? "font-bold text-white text-[#E50914]" : ""}
+                className={pathname.startsWith("/education") ? "font-bold text-white text-[#E50914]" : ""}
               >
                 Education
               </Link>
@@ -67,25 +67,25 @@ export function Navbar({ profileImage = asset("/sites/sumanthsamala/blue.9b293a4
             <li>
               <Link
                 href="/work-experience"
-                className={pathname === "/work-experience" ? "font-bold text-white text-[#E50914]" : ""}
+                className={pathname.startsWith("/work-experience") ? "font-bold text-white text-[#E50914]" : ""}
               >
                 Experience
               </Link>
             </li>
             <li>
-              <Link href="/skills" className={pathname === "/skills" ? "font-bold text-white text-[#E50914]" : ""}>
+              <Link href="/skills" className={pathname.startsWith("/skills") ? "font-bold text-white text-[#E50914]" : ""}>
                 Skills
               </Link>
             </li>
             <li>
-              <Link href="/projects" className={pathname === "/projects" ? "font-bold text-white text-[#E50914]" : ""}>
+              <Link href="/projects" className={pathname.startsWith("/projects") ? "font-bold text-white text-[#E50914]" : ""}>
                 Projects
               </Link>
             </li>
             <li>
               <Link
                 href="/honors"
-                className={pathname === "/honors" ? "font-bold text-white text-[#E50914]" : ""}
+                className={pathname.startsWith("/honors") ? "font-bold text-white text-[#E50914]" : ""}
               >
                 Honors
               </Link>
@@ -93,13 +93,13 @@ export function Navbar({ profileImage = asset("/sites/sumanthsamala/blue.9b293a4
             <li>
               <Link
                 href="/recommendations"
-                className={pathname === "/recommendations" ? "font-bold text-white text-[#E50914]" : ""}
+                className={pathname.startsWith("/recommendations") ? "font-bold text-white text-[#E50914]" : ""}
               >
                 Recommendations
               </Link>
             </li>
             <li>
-              <Link href="/contact-me" className={pathname === "/contact-me" ? "font-bold text-white text-[#E50914]" : ""}>
+              <Link href="/contact-me" className={pathname.startsWith("/contact-me") ? "font-bold text-white text-[#E50914]" : ""}>
                 Hire Me
               </Link>
             </li>

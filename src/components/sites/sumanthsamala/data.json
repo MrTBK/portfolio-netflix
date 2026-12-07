@@ -186,7 +186,7 @@
       "description": "Enterprise decision-support system built for automotive manufacturer COFICAB. Includes automated Python/SSIS ETL pipelines extracting complex manufacturing Excel data into SQL Server, Star Schema Data Warehouse, Power BI KPI dashboards, and an enterprise AI assistant.",
       "techUsed": "Python, SSIS, SQL Server, Power BI, Flask, Angular, AI Chatbot",
       "category": "BI & Data Engineering",
-      "githubUrl": "https://github.com/MrTBK/Customer360",
+      "repoLabel": "COFICAB Group",
       "image": {
         "url": "/sites/mrtbk/coficab.png"
       }
@@ -316,7 +316,7 @@
       "description": "Interactive gym member-service and staff operations prototype built with React, TypeScript, and Vite. Implements memberships and payment tracking, capacity-guarded group class reservations, manual staff occupancy updates, and role-based member/manager routes with 28 unit tests.",
       "techUsed": "React, TypeScript, Vite, Tailwind CSS, UI/UX Design",
       "category": "Mobile & Web",
-      "repoLabel": "Prototype · React & TS",
+      "githubUrl": "https://github.com/MrTBK/sallefit",
       "image": {
         "url": "/sites/mrtbk/sallefit.png"
       }

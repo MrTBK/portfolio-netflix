@@ -16,31 +16,31 @@ interface TopPick {
 const PICKS_BY_SECTION: Record<string, { imgSrc: string; route: string }> = {
   Education: {
     imgSrc: "/sites/sumanthsamala/picks/education.jpg",
-    route: "/education",
+    route: "/education/",
   },
   Experience: {
     imgSrc: "/sites/sumanthsamala/picks/experience.jpg",
-    route: "/work-experience",
+    route: "/work-experience/",
   },
   Projects: {
     imgSrc: "/sites/sumanthsamala/picks/projects.jpg",
-    route: "/projects",
+    route: "/projects/",
   },
   Skills: {
     imgSrc: "/sites/sumanthsamala/picks/skills.jpg",
-    route: "/skills",
+    route: "/skills/",
   },
   Honors: {
     imgSrc: "/sites/sumanthsamala/picks/honors.jpg",
-    route: "/honors",
+    route: "/honors/",
   },
   Recommendations: {
     imgSrc: "/sites/sumanthsamala/picks/recommendations.jpg",
-    route: "/recommendations",
+    route: "/recommendations/",
   },
   "Contact Me": {
     imgSrc: "/sites/sumanthsamala/picks/contact.jpg",
-    route: "/contact-me",
+    route: "/contact-me/",
   },
 };
 
@@ -398,10 +398,10 @@ export default function ProfileDashboard({
           className="card-row flex gap-4 overflow-x-auto pb-4 scroll-smooth no-scrollbar"
         >
           {topPicks.map((item, idx) => (
-            <div
+            <Link
               key={idx}
-              className="pick-card group relative flex-shrink-0 w-52 sm:w-64 h-36 sm:h-44 rounded-lg overflow-hidden bg-zinc-900 border border-zinc-800 hover:border-red-600 transition-all duration-300 hover:scale-105 hover:z-20 shadow-md hover:shadow-2xl hover:shadow-red-600/30 cursor-pointer"
-              onClick={() => router.push(item.route)}
+              href={item.route}
+              className="pick-card group relative flex-shrink-0 w-52 sm:w-64 h-36 sm:h-44 rounded-lg overflow-hidden bg-zinc-900 border border-zinc-800 hover:border-red-600 transition-all duration-300 hover:scale-105 hover:z-20 shadow-md hover:shadow-2xl hover:shadow-red-600/30 cursor-pointer block"
               style={{ animationDelay: `${0.1 * idx}s` }}
             >
               {/* Original Portfolio Picture */}
@@ -420,7 +420,7 @@ export default function ProfileDashboard({
                   {item.title}
                 </span>
               </div>
-            </div>
+            </Link>
           ))}
         </div>
       </div>

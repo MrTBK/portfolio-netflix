@@ -1,7 +1,7 @@
 "use client";
 
 import React from "react";
-import { useRouter } from "next/navigation";
+import Link from "next/link";
 import { asset } from "@/lib/asset";
 
 interface ProfileItem {
@@ -38,7 +38,6 @@ export const PROFILES: ProfileItem[] = [
 ];
 
 export default function BrowsePage() {
-  const router = useRouter();
 
   const handleSelectProfile = (profile: ProfileItem) => {
     // Store selected profile in localStorage/session
@@ -47,7 +46,6 @@ export default function BrowsePage() {
       sessionStorage.setItem("profileImage", profile.image);
       sessionStorage.setItem("backgroundGif", profile.backgroundGif);
     }
-    router.push(`/profile/${profile.name}`);
   };
 
   return (
@@ -57,9 +55,10 @@ export default function BrowsePage() {
       </p>
       <div className="profiles !mb-6 sm:!mb-12">
         {PROFILES.map((p, index) => (
-          <div
+          <Link
             key={index}
-            className="profile-card"
+            href={`/profile/${p.name}/`}
+            className="profile-card cursor-pointer"
             onClick={() => handleSelectProfile(p)}
           >
             <div className="image-container">
@@ -70,7 +69,7 @@ export default function BrowsePage() {
               />
             </div>
             <h3 className="profile-name">{p.name}</h3>
-          </div>
+          </Link>
         ))}
       </div>
     </div>

@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
 import "./globals.css";
 import "@/components/sites/sumanthsamala/sumanthsamala.css";
+import { asset } from "@/lib/asset";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://mohamedaziztabakh.com"),
+  metadataBase: new URL("https://mrtbk.github.io/portfolio-netflix/"),
   title: {
     default: "Mohamed Aziz Tabakh | Business Intelligence & Data Developer",
     template: "%s | Mohamed Aziz Tabakh",
@@ -32,7 +33,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: "https://mohamedaziztabakh.com",
+    url: "https://mrtbk.github.io/portfolio-netflix/",
     title: "Mohamed Aziz Tabakh | Business Intelligence & Data Developer",
     description:
       "Interactive Netflix-themed developer portfolio of Mohamed Aziz Tabakh — Business Intelligence, Data Engineering, and Competitive Programming.",
@@ -54,8 +55,8 @@ export const metadata: Metadata = {
     images: ["/sites/mrtbk/catemer360.png"],
   },
   icons: {
-    icon: "/sites/sumanthsamala/blue.9b293a4a6ef065903a8f.png",
-    apple: "/sites/sumanthsamala/blue.9b293a4a6ef065903a8f.png",
+    icon: asset("/sites/sumanthsamala/blue.9b293a4a6ef065903a8f.png"),
+    apple: asset("/sites/sumanthsamala/blue.9b293a4a6ef065903a8f.png"),
   },
 };
 

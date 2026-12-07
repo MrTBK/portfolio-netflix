@@ -140,7 +140,7 @@ export default function SkillsPage() {
         tagline: "Automated Cleansing & SQLAlchemy",
         svgIcon: (
           <svg className="w-8 h-8 fill-current text-emerald-400" viewBox="0 0 24 24">
-            <path d="M12 4V1L8 5l4 4V6c3.31 0 6 2.69 6 6 0 1.01-.25 1.97-.7 2.8l1.46 1.46A7.93 7.93 0 0020 12c0-4.42-3.58-8-8-8zm0 14c-3.31-6-6 2.69-6 6 0 1.01.25 1.97.7 2.8L5.24 7.74A7.93 7.93 0 004 12c0 4.42 3.58 8 8 8v3l4-4-4-4v3z" />
+            <path d="M12 4V1L8 5l4 4V6c3.31 0 6 2.69 6 6 0 1.01-.25 1.97-.7 2.8l1.46 1.46A7.93 7.93 0 0020 12c0-4.42-3.58-8-8-8zm0 14c-3.31 0-6-2.69-6-6 0-1.01.25-1.97.7-2.8L5.24 7.74A7.93 7.93 0 004 12c0 4.42 3.58 8 8 8v3l4-4-4-4v3z" />
           </svg>
         ),
         summary:
@@ -223,7 +223,7 @@ export default function SkillsPage() {
           "Authored analytical queries utilizing CTEs, Window Functions, and subqueries.",
           "Built database triggers for auditing and automated record timestamping.",
         ],
-        appliedProject: "Catemer360 & ESEN Manouba",
+        appliedProject: "Customer360 & ESEN Manouba",
         projectLink: "/projects",
       },
 
@@ -450,6 +450,54 @@ export default function SkillsPage() {
         appliedProject: "Netflix Portfolio & Web Applications",
         projectLink: "/projects",
       },
+      {
+        id: "flutter-dart",
+        name: "Flutter & Dart Mobile",
+        category: "Web & APIs",
+        level: "Offline-First Mobile",
+        rating: 88,
+        yearsOrUsage: "Masroufi Personal Finance App",
+        accentColor: "from-sky-500 to-cyan-700",
+        tagline: "Cross-Platform Mobile & Local SQLite",
+        svgIcon: (
+          <svg className="w-8 h-8 fill-current text-sky-400" viewBox="0 0 24 24">
+            <path d="M14.314 0L2.3 12 6 15.7 21.684.013h-7.37zm.014 11.072L7.857 17.53l6.47 6.47H21.7l-6.46-6.468 6.46-6.46h-7.372z" />
+          </svg>
+        ),
+        summary:
+          "Offline-first mobile UI development in Flutter and Dart with local SQLite persistence and multilingual Arabic/French/English layouts.",
+        details: [
+          "Built Masroufi personal finance mobile app tailored for Tunisian users.",
+          "Stored transactions and budgets locally with SQLite and zero cloud dependency.",
+          "Designed category breakdowns, wallet views, and responsive mobile layouts.",
+        ],
+        appliedProject: "Masroufi (مصروفي)",
+        projectLink: "/projects",
+      },
+      {
+        id: "threejs-cv",
+        name: "Three.js, WebGL & YOLOv8",
+        category: "Web & APIs",
+        level: "3D & Computer Vision",
+        rating: 89,
+        yearsOrUsage: "3D Digital Twins & Pose Tracking",
+        accentColor: "from-violet-600 to-fuchsia-700",
+        tagline: "Interactive 3D Scenes & Vision Analytics",
+        svgIcon: (
+          <svg className="w-8 h-8 fill-current text-violet-400" viewBox="0 0 24 24">
+            <path d="M12 2L2 7.5v9L12 22l10-5.5v-9L12 2zm0 2.3l7.4 4.1L12 12.5 4.6 8.4 12 4.3zM4 10.1l7 3.9v5.7l-7-3.9v-5.7zm9 9.6V14l7-3.9v5.7l-7 3.9z" />
+          </svg>
+        ),
+        summary:
+          "Real-time 3D WebGL scene rendering with Three.js paired with YOLOv8 pose telemetry, heatmaps, and autonomous rover simulation.",
+        details: [
+          "Built Smart Restaurant Digital Twin combining Three.js 3D models with multi-camera analytics.",
+          "Rendered SolarCore, an interactive 3D solar-system developer portfolio in Angular and Three.js.",
+          "Integrated spatial density heatmaps and wait-time operational metrics.",
+        ],
+        appliedProject: "Smart Restaurant Digital Twin & SolarCore",
+        projectLink: "/projects",
+      },
 
       // 4. DEVOPS & SYSTEMS
       {
@@ -494,7 +542,7 @@ export default function SkillsPage() {
         summary:
           "Branching workflows, semantic commits, automated CI workflows, and code review governance on GitHub.",
         details: [
-          "Maintained 10+ public engineering repositories on GitHub (@MrTBK).",
+          "Maintained 24 public engineering repositories on GitHub (@MrTBK).",
           "Managed pull requests, merge conflict resolutions, and project issues.",
           "Organized repository documentation, architecture diagrams, and release tags.",
         ],
@@ -548,6 +596,30 @@ export default function SkillsPage() {
         ],
         appliedProject: "Youth Yes We Care Association",
         projectLink: "/work-experience",
+      },
+      {
+        id: "owasp-security",
+        name: "OWASP API Security & ZAP",
+        category: "DevOps & Systems",
+        level: "Security Auditing",
+        rating: 87,
+        yearsOrUsage: "API Top 10 & Automated Tests",
+        accentColor: "from-red-600 to-orange-700",
+        tagline: "Newman Assertions & Vulnerability Triage",
+        svgIcon: (
+          <svg className="w-8 h-8 fill-current text-orange-400" viewBox="0 0 24 24">
+            <path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm0 6a3 3 0 013 3v1h1v5H8v-5h1v-1a3 3 0 013-3zm0 2a1 1 0 00-1 1v1h2v-1a1 1 0 00-1-1z" />
+          </svg>
+        ),
+        summary:
+          "OWASP API Security Top 10 (2023) testing using Dockerized targets, Postman/Newman test suites, and OWASP ZAP scanning.",
+        details: [
+          "Audited the VAmPI REST API in local Docker across 44 automated Postman/Newman assertions.",
+          "Verified 8 findings including BOLA, mass assignment (BOPLA), SQL injection, and weak JWT secrets.",
+          "Documented remediation guidance and reproducible live-demo scripts.",
+        ],
+        appliedProject: "P21 VAmPI API Security Audit",
+        projectLink: "/projects",
       },
     ],
     []
@@ -1326,15 +1398,26 @@ export default function SkillsPage() {
                   </span>
                 </div>
 
-                {selectedSkill.projectLink && (
-                  <Link
-                    href={selectedSkill.projectLink}
-                    onClick={() => setSelectedSkill(null)}
-                    className="px-4 py-2 rounded-lg bg-red-600 hover:bg-red-700 text-white font-bold text-xs transition-colors shrink-0 text-center"
-                  >
-                    View Project ↗
-                  </Link>
-                )}
+                {selectedSkill.projectLink &&
+                  (selectedSkill.projectLink.startsWith("http") ? (
+                    <a
+                      href={selectedSkill.projectLink}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      onClick={() => setSelectedSkill(null)}
+                      className="px-4 py-2 rounded-lg bg-red-600 hover:bg-red-700 text-white font-bold text-xs transition-colors shrink-0 text-center"
+                    >
+                      View Project ↗
+                    </a>
+                  ) : (
+                    <Link
+                      href={selectedSkill.projectLink}
+                      onClick={() => setSelectedSkill(null)}
+                      className="px-4 py-2 rounded-lg bg-red-600 hover:bg-red-700 text-white font-bold text-xs transition-colors shrink-0 text-center"
+                    >
+                      View Project ↗
+                    </Link>
+                  ))}
               </div>
             </div>
           </div>

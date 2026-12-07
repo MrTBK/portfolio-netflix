@@ -13,12 +13,14 @@ interface WorkExperience {
   id: string;
   role: string;
   company: string;
+  companyLinkedin?: string;
   type: string;
   location: string;
   period: string;
   badge: string;
   badgeColor: string;
   mentor?: string;
+  mentorLinkedin?: string;
   overview: string;
   achievements: string[];
   techStack: string[];
@@ -36,7 +38,8 @@ const EXPERIENCES: WorkExperience[] = [
     period: "July 2026 – August 2026",
     badge: "FEATURED INDUSTRY EXPERIENCE",
     badgeColor: "bg-red-500/20 text-red-300 border-red-500/40",
-    mentor: "Encadré par Wassim Adeyssi (BI & Data Supervisor)",
+    mentor: "Supervised by Wassim Adeyssi (BI & Data Supervisor)",
+    mentorLinkedin: "https://www.linkedin.com/in/wassim-adeyssi-936334178/",
     featured: true,
     recommendationLink: "/recommendations",
     overview:
@@ -64,6 +67,7 @@ const EXPERIENCES: WorkExperience[] = [
     id: "esen-pm",
     role: "Project Manager · Part-time",
     company: "ESEN HiVE Club",
+    companyLinkedin: "https://www.linkedin.com/company/esen-hive-club/",
     type: "Leadership & Operations · On-site",
     location: "ESEN Manouba, Tunis",
     period: "August 2026 – Present",
@@ -88,6 +92,7 @@ const EXPERIENCES: WorkExperience[] = [
     id: "esen-lead",
     role: "Problem Solving Department Leader",
     company: "ESEN HiVE Club",
+    companyLinkedin: "https://www.linkedin.com/company/esen-hive-club/",
     type: "Technical Leadership · Part-time",
     location: "ESEN Manouba, Tunis",
     period: "September 2025 – June 2026 · 10 mos",
@@ -187,7 +192,7 @@ export default function WorkExperiencePage() {
           {/* Metric Highlights */}
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 sm:gap-4 mt-8">
             <div className="p-3.5 rounded-xl bg-zinc-900/90 border border-zinc-800 text-center">
-              <div className="text-2xl font-black text-white">4+</div>
+              <div className="text-2xl font-black text-white">{EXPERIENCES.length}</div>
               <div className="text-[11px] text-gray-400 font-medium mt-0.5">Organizations &amp; Roles</div>
             </div>
             <div className="p-3.5 rounded-xl bg-zinc-900/90 border border-zinc-800 text-center">
@@ -280,11 +285,36 @@ export default function WorkExperiencePage() {
                     {exp.role}
                   </h2>
                   <p className="text-sm font-semibold text-gray-200 mt-1">
-                    🏢 {exp.company} &bull; <span className="text-gray-400 font-normal">{exp.type}</span>
+                    🏢{" "}
+                    {exp.companyLinkedin ? (
+                      <a
+                        href={exp.companyLinkedin}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="hover:text-cyan-400 underline decoration-zinc-600 underline-offset-2 transition-colors"
+                      >
+                        {exp.company}
+                      </a>
+                    ) : (
+                      exp.company
+                    )}{" "}
+                    &bull; <span className="text-gray-400 font-normal">{exp.type}</span>
                   </p>
                   {exp.mentor && (
                     <p className="text-xs text-cyan-400 font-medium mt-1">
-                      👤 {exp.mentor}
+                      👤{" "}
+                      {exp.mentorLinkedin ? (
+                        <a
+                          href={exp.mentorLinkedin}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="hover:text-cyan-300 underline decoration-cyan-500/40 underline-offset-2 transition-colors"
+                        >
+                          {exp.mentor}
+                        </a>
+                      ) : (
+                        exp.mentor
+                      )}
                     </p>
                   )}
                   <p className="text-xs text-gray-400 mt-0.5">
