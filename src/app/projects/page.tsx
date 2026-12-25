@@ -87,6 +87,13 @@ const TECH_EMOJIS: Record<string, string> = {
   "H-Bridge": "🔌",
   Ultrasonic: "📡",
   Mecanum: "🛞",
+  FastMCP: "🧩",
+  "Apache HBase": "🗄️",
+  HDFS: "💾",
+  TikZ: "📐",
+  "Aho-Corasick": "⚡",
+  Tkinter: "🖥️",
+  "Data Structures": "🌳",
 };
 
 const CATEGORIES = [

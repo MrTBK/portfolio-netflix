@@ -29,7 +29,7 @@
         "Modeled a Star Schema Data Warehouse under SSMS optimized for high-performance analytical queries.",
         "Built a Full-Stack management platform integrating interactive Power BI dashboards and an enterprise AI assistant."
       ],
-      "dateRange": "Aout 2026 - Aout 2026"
+      "dateRange": "August 2026"
     },
     {
       "name": "ESEN HiVE Club",
@@ -162,6 +162,46 @@
   ],
   "allProjects": [
     {
+      "title": "Olist E-Commerce BI Solution",
+      "description": "End-to-end Business Intelligence platform on 9 official Olist CSV datasets (99,441 Brazilian orders, 13.22M BRL delivered GMV). Includes a Python ETL pipeline, 11-table constellation warehouse, Power BI PBIP/TMDL/PBIR project with 45 lint-clean DAX measures and IBCS theme, 6-month classical forecast ensemble (Theta 10.07% MAPE), typed FastMCP SQLite tools, LaTeX report, Swiss Modern slide deck, and interactive web dashboard.",
+      "techUsed": "Power BI, DAX, Power Query M, Python, SQLite, FastMCP, LaTeX",
+      "category": "BI & Data Engineering",
+      "githubUrl": "https://github.com/MrTBK/Olist-E-Commerce",
+      "image": {
+        "url": "/sites/mrtbk/olist_bi.png"
+      }
+    },
+    {
+      "title": "Tarikhi — Interactive 3D Historical App",
+      "description": "Interactive 3D educational app following Fatima al-Fihriya from Aghlabid Kairouan to al-Qarawiyyin in Fez. Combines two Three.js / React Three Fiber worlds, an avatar with audio-driven lip sync, grounded Arabic dialogue backed by SQLite FTS5 retrieval, 17 offline prerecorded Arabic voice clips, optional Gemini/Groq Whisper AI, and a 4-question quiz served via FastAPI and Docker.",
+      "techUsed": "Three.js, React, FastAPI, Python, SQLite, Docker, WebGL",
+      "category": "AI & Machine Learning",
+      "githubUrl": "https://github.com/MrTBK/tarikhi",
+      "image": {
+        "url": "/sites/mrtbk/tarikhi.png"
+      }
+    },
+    {
+      "title": "Apache HBase — Big Data Research Report",
+      "description": "Academic research report on Apache HBase (ESEN, University of Manouba) authored in LaTeX with custom TikZ architecture diagrams. Covers wide-column data modeling, HDFS/ZooKeeper architecture, LSM-tree read/write paths, security, ecosystem integrations, and an IoT telemetry case study.",
+      "techUsed": "Apache HBase, HDFS, LaTeX, TikZ, Data Warehouse",
+      "category": "Systems & Infrastructure",
+      "githubUrl": "https://github.com/MrTBK/apache-hbase",
+      "image": {
+        "url": "/sites/mrtbk/apache_hbase.png"
+      }
+    },
+    {
+      "title": "Human Proteome Word Search (Aho-Corasick)",
+      "description": "Algorithmic bioinformatics tool searching 2,964 English words across 20,588 human UniProt protein sequences (11.4M amino acids). Replaces naive O(W·S) nested loops (83.4s) with a custom Aho-Corasick automaton (8.25s, 10.1x speedup, 0 discrepancy) paired with a Tkinter desktop GUI and LaTeX complexity report.",
+      "techUsed": "Python, Aho-Corasick, Tkinter, LaTeX, Data Structures",
+      "category": "AI & Machine Learning",
+      "githubUrl": "https://github.com/MrTBK/mots-anglais-proteome-humain",
+      "image": {
+        "url": "/sites/mrtbk/proteome_aho.png"
+      }
+    },
+    {
       "title": "SupplyChainIQ Platform",
       "description": "End-to-end supply chain decision-making platform for inventory control, supplier evaluation, demand forecasting with ML, and logistics risk assessment with automated ETL and analytical Data Warehouse.",
       "techUsed": "Python, SQL Server, Power BI, Data Warehouse, ETL, Machine Learning",
@@ -253,7 +293,7 @@
     },
     {
       "title": "Shadow-Code — Deep RL Chess Engine",
-      "description": "🎮 Feature-rich chess game featuring a Deep Reinforcement Learning (DRL) AI agent, real-time online multiplayer over network sockets, comprehensive game-state evaluation, and Pygame interface.",
+      "description": "Feature-rich chess game featuring a Deep Reinforcement Learning (DRL) AI agent, real-time online multiplayer over network sockets, comprehensive game-state evaluation, and Pygame interface.",
       "techUsed": "Python, Pygame, Deep RL, Neural Networks, Sockets, Game AI",
       "category": "AI & Machine Learning",
       "githubUrl": "https://github.com/MrTBK/Shadow-Code",
